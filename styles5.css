@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.bigbox {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+.leftside {
+  display: flex;
+  flex: 0 0 220px;
+  flex-direction: column;
+  gap: 10px;
+  background-color: rgba(22, 49, 79, 1);
+  padding: 24px;
+  color: white;
+}
+
+.leftside > p {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.sidebar-content p {
+  padding: 15px 12px;
+  color: rgb(219, 234, 254);
+  border-radius: 6px;
+}
+
+.sidebar-content p:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.rightside {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  background-color: rgba(238, 242, 246, 1);
+  padding: 28px;
+}
+
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.head {
+  font-size: 13px;
+  font-weight: 800px;
+  color: rgb(100, 116, 139);
+}
+
+.what {
+  margin-top: 6px;
+  font-size: 28px;
+}
+
+button {
+  padding: 10px 16px;
+  color: white;
+  background-color: rgba(32, 94, 255, 1);
+  border-radius: 6px;
+  font-weight: 700;
+  border: none;
+}
+
+.bottom-section {
+  display: flex;
+  gap: 16px;
+}
+
+strong {
+  display: block;
+  margin-top: 12px;
+  font-size: 28px;
+  color: rgb(23, 32, 51);
+}
+
+.card1 {
+  flex: 1;
+  border: 1px solid rgb(204, 204, 204);
+  border-radius: 8px;
+  min-height: 110px;
+  padding: 18px;
+  color: rgb(100, 116, 139);
+  background: white;
+}
+
+.card2 {
+  flex: 1;
+  border: 1px solid rgb(204, 204, 204);
+  border-radius: 8px;
+  min-height: 110px;
+  padding: 18px;
+  color: rgb(100, 116, 139);
+  background: white;
+}
+
+.card3 {
+  flex: 1;
+  border: 1px solid rgb(204, 204, 204);
+  border-radius: 8px;
+  min-height: 110px;
+  padding: 18px;
+  color: rgb(100, 116, 139);
+  background: white;
+}

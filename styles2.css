@@ -1,0 +1,29 @@
+.bigbox {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+.green {
+  background-color: rgb(5, 108, 5);
+  color: white;
+}
+
+a {
+  text-decoration: none;
+  border: 1px solid rgb(198, 196, 196);
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.bigleft {
+  display: flex;
+  gap: 10px;
+}
+
+.bigright {
+  display: flex;
+  gap: 10px;
+}
